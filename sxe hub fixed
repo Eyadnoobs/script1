@@ -3,7 +3,7 @@ local LocalPlayer = Players.LocalPlayer
 
 -- Usernames that ARE allowed to use the script
 local allowedUsers = {
-    "YourUsername",
+    "Baytan3778",
     "FriendName1",
     "FriendName2",
 }
