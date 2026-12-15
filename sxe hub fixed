@@ -2,7 +2,7 @@ local Players = game:GetService("Players")
 local Player = Players.LocalPlayer
 
 local Whitelist = {
-    ["YourUsername"] = true,
+    ["Baytan3778"] = true,
     ["FriendUsername"] = true,
     ["AnotherUsername"] = true,
 }
