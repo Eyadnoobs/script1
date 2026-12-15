@@ -4,8 +4,6 @@ local LocalPlayer = Players.LocalPlayer
 -- Usernames that ARE allowed to use the script
 local allowedUsers = {
     "Baytan3778",
-    "FriendName1",
-    "FriendName2",
 }
 
 -- Lowercase lookup table so capitalization doesn't matter
