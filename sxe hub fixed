@@ -6,7 +6,7 @@ while not LocalPlayer do
 end
 
 local userList = {
-    "YourUsername",
+    "Baytan3778",
     "FriendName1",
 }
 
